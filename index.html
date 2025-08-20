@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queiroz Cars - Encontre o carro perfeito para você</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/formularios.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo-container">
+            <img src="caminho/para/sua-logo.png" alt="Logo Queiroz Cars" class="logo-img">
+            <span class="nome-empresa">Queiroz Cars</span>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Pesquisar carros..." class="search-input">
+            <button class="search-button">🔍</button>
+        </div>
+        <button class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>Descubra a liberdade sobre quatro rodas</h1>
+                <p>Os melhores veículos com as melhores condições de mercado.</p>
+            </div>
+        </section>
+
+        <section class="cta-registro">
+            <div class="container">
+                <h2>Seu próximo carro está a um clique de distância</h2>
+                <p>Crie sua conta ou faça login para acessar ofertas exclusivas e agendar seu test drive.</p>
+                <div class="botoes-cta">
+                    <a href="registro.html" class="btn-principal">Criar Conta</a>
+                    <a href="login.html" class="btn-secundario">Fazer Login</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="carrossel-container">
+            <div class="carrossel">
+                <div class="slides">
+                    <a href="lamborghini.html">
+                        <img src="lambo.jpg" alt="Lamborghini Aventador">
+                    </a>
+                    <a href="dodgeram.html">
+                        <img src="dodge.jfif" alt="Dodge Ram 1500">
+                    </a>
+                    <a href="corolla.html">
+                        <img src="corolla.jfif" alt="Toyota Corolla">
+                    </a>
+                </div>
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+        </section>
+        
+        </main>
+
+    <aside id="menu-lateral" class="menu-lateral">
+        <button class="close-menu">&times;</button>
+        <nav>
+            <ul>
+                <li><a href="#">Agendar Test Drive</a></li>
+                <li><a href="#">Suporte</a></li>
+                <li><a href="#">Financiamento</a></li>
+                <li><a href="#">Localização</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="overlay"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

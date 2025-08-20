@@ -1,0 +1,49 @@
+/* css/formularios.css */
+
+.form-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh; /* Garante que a página tenha uma altura mínima */
+    background-color: var(--cinza-claro);
+    padding: 20px;
+}
+
+.form-container {
+    background-color: var(--branco-puro);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.form-container h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--azul-escuro);
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-container button {
+    margin-top: 10px;
+}
+
+.form-container p {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}

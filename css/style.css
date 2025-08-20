@@ -1,0 +1,382 @@
+/* css/style.css */
+
+:root {
+    --azul-escuro: #0a1128;
+    --branco-puro: #ffffff;
+    --cinza-claro: #f0f4f8;
+    --azul-claro-hover: #1f3a93;
+    --sombra: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cinza-claro);
+    color: var(--azul-escuro);
+}
+
+/* --- Cabeçalho --- */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--branco-puro);
+    box-shadow: var(--sombra);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 80px; /* Ajuste o tamanho da sua logo aqui */
+    margin-right: 10px;
+}
+
+.nome-empresa {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--azul-escuro);
+}
+
+.search-bar {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    overflow: hidden;
+    flex-grow: 1; /* Permite que a barra de pesquisa se expanda */
+    max-width: 600px;
+    margin: 0 20px;
+}
+
+.search-input {
+    border: none;
+    padding: 10px 20px;
+    width: 100%;
+    outline: none;
+}
+
+.search-button {
+    background-color: var(--azul-escuro);
+    color: var(--branco-puro);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: var(--azul-claro-hover);
+}
+
+/* --- Menu Hamburguer --- */
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    width: 100%;
+    height: 3px;
+    background-color: var(--azul-escuro);
+    transition: all 0.3s ease;
+}
+
+/* --- Hero Section --- */
+.hero {
+    height: 80vh; /* Ocupa 80% da altura da viewport */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--branco-puro);
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1920x1080?text=Fundo+do+Site') no-repeat center center/cover;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+/* --- Chamada para Ação (CTA) --- */
+.cta-registro {
+    background-color: var(--azul-escuro);
+    color: var(--branco-puro);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cta-registro h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.cta-registro p {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    opacity: 0.8;
+}
+
+.botoes-cta {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Garante que os botões se quebrem em telas menores */
+}
+
+.btn-principal,
+.btn-secundario {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-principal {
+    background-color: var(--branco-puro);
+    color: var(--azul-escuro);
+    border: 2px solid var(--branco-puro);
+}
+
+.btn-principal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: var(--branco-puro);
+    border: 2px solid var(--branco-puro);
+}
+
+.btn-secundario:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Menu Lateral (Sidebar) --- */
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 100%;
+    background-color: var(--azul-escuro);
+    color: var(--branco-puro);
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    padding: 20px;
+    z-index: 2000;
+    box-shadow: -4px 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.menu-lateral.aberto {
+    transform: translateX(0);
+}
+
+.menu-lateral .close-menu {
+    background: none;
+    border: none;
+    color: var(--branco-puro);
+    font-size: 2rem;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    margin-top: 60px;
+}
+
+.menu-lateral a {
+    display: block;
+    padding: 15px 0;
+    color: var(--branco-puro);
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s;
+}
+
+.menu-lateral a:hover {
+    background-color: var(--azul-claro-hover);
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.overlay.ativo {
+    opacity: 1;
+    visibility: visible;
+}
+/* style.css */
+
+/* ... (código CSS anterior) ... */
+
+/* --- Carrossel de Imagens --- */
+/* style.css */
+
+/* ... (código anterior) ... */
+
+/* --- Carrossel de Imagens Corrigido --- */
+.carrossel-container {
+    padding: 50px 0;
+    background-color: var(--branco-puro);
+    text-align: center;
+}
+
+.carrossel {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+}
+
+.carrossel .slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 300%; /* Ajuste a largura para 100% * número de slides */
+}
+
+.carrossel .slides a {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.carrossel .slides img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carrossel button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: var(--branco-puro);
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    z-index: 10;
+}
+
+.carrossel .prev {
+    left: 10px;
+    border-radius: 5px;
+}
+
+.carrossel .next {
+    right: 10px;
+    border-radius: 5px;
+}
+/* style.css */
+
+/* ... (código anterior) ... */
+
+/* --- Estilo da página de detalhes do carro --- */
+.detalhes-carro {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.detalhes-carro h1 {
+    font-size: 2.5rem;
+    color: var(--azul-escuro);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.info-carro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.img-detalhe {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+}
+
+.descricao {
+    text-align: left;
+    max-width: 600px;
+}
+
+.descricao h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.descricao p {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.descricao ul {
+    list-style: none;
+    padding: 0;
+}
+
+.descricao li {
+    background-color: var(--cinza-claro);
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.descricao a {
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .info-carro {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 50px;
+    }
+}
